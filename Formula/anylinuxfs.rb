@@ -90,12 +90,10 @@ class Anylinuxfs < Formula
       system "gmake BUILD_BSD_INIT=1 -- init/init-freebsd"
       libexec.install "init/init-freebsd"
     end
-
-    post_install
   end
 
-  def post_install
-    system "#{bin}/anylinuxfs", "upgrade-config", "#{etc}/anylinuxfs.toml", "-o", "#{etc}/anylinuxfs.toml"
+  post_install_steps do
+    run "anylinuxfs", args: ["upgrade-config", "{{etc}}/anylinuxfs.toml", "-o", "{{etc}}/anylinuxfs.toml"], base: :bin
   end
 
   test do

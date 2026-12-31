@@ -25,7 +25,7 @@ class Anylinuxfs < Formula
   # libkrun only supports Hypervisor.framework on arm64
   depends_on arch: :arm64
   depends_on :macos
-  depends_on "util-linux"
+  depends_on "libblkid"
 
   resource "gvproxy" do
     url "https://github.com/containers/gvisor-tap-vsock/archive/refs/tags/v0.8.9.tar.gz"

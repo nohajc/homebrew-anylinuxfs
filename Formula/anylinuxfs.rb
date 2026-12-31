@@ -11,7 +11,7 @@ class Anylinuxfs < Formula
     root_url "https://github.com/nohajc/homebrew-anylinuxfs/releases/download/v#{VERSION}"
     sha256 cellar: :any, arm64_golden_gate: "0840a8583762c478fc666f117e55747dd017c1ad5f1e31a825ecda4d16b80022"
     sha256 cellar: :any, arm64_tahoe:       "639187e85af600cf2b60bad456a9914052373860fe2aec283360aae883abf6d7"
-    sha256 cellar: :any, arm64_sequoia:     "dbaf0aa83acc737b2b24f1ae1653ffafe565d91b36f6fd015f6c7c597cef357b"
+    sha256 cellar: :any, arm64_sequoia:     "bb0e53acf429cd7330d22c40dd12955331972d4e4e2f3c66b6a412017501708b"
   end
 
   depends_on "go" => :build

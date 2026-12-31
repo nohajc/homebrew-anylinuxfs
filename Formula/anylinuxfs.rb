@@ -10,7 +10,7 @@ class Anylinuxfs < Formula
   bottle do
     root_url "https://github.com/nohajc/homebrew-anylinuxfs/releases/download/v#{VERSION}"
     sha256 cellar: :any, arm64_golden_gate: "0840a8583762c478fc666f117e55747dd017c1ad5f1e31a825ecda4d16b80022"
-    sha256 cellar: :any, arm64_tahoe:       "c47d10abca00d04cb486afb77545a5d0de85ae797488e3675c438bbcf32467c5"
+    sha256 cellar: :any, arm64_tahoe:       "639187e85af600cf2b60bad456a9914052373860fe2aec283360aae883abf6d7"
     sha256 cellar: :any, arm64_sequoia:     "dbaf0aa83acc737b2b24f1ae1653ffafe565d91b36f6fd015f6c7c597cef357b"
   end
 

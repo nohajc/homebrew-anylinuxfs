@@ -1,15 +1,15 @@
 class Anylinuxfs < Formula
-  VERSION = "0.21.1".freeze
+  VERSION = "0.21.2".freeze
 
   desc "Mount any linux-supported filesystem read/write using nfs and a microVM"
   homepage "https://github.com/nohajc/anylinuxfs"
   url "https://github.com/nohajc/anylinuxfs/archive/refs/tags/v#{VERSION}.tar.gz"
-  sha256 "74248385ed1b2ef36abc42849b9dd6fb4b7494f2ea1b6c2a4e8ed757e8c358f6"
+  sha256 "339bdd72140e4c677a4bf7263c793464da6649fe30b47b8a8f4bd2b63b92d6ee"
   license "GPL-3.0-or-later"
 
   bottle do
     root_url "https://github.com/nohajc/homebrew-anylinuxfs/releases/download/v#{VERSION}"
-    sha256 cellar: :any, arm64_golden_gate: "1eafb2db48298b996b0e6b020c21eae0a264f9d37b18a1e0e41349b7b430ea09"
+    sha256 cellar: :any, arm64_golden_gate: "0840a8583762c478fc666f117e55747dd017c1ad5f1e31a825ecda4d16b80022"
     sha256 cellar: :any, arm64_tahoe:       "c47d10abca00d04cb486afb77545a5d0de85ae797488e3675c438bbcf32467c5"
     sha256 cellar: :any, arm64_sequoia:     "dbaf0aa83acc737b2b24f1ae1653ffafe565d91b36f6fd015f6c7c597cef357b"
   end
